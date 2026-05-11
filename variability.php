@@ -161,7 +161,7 @@ function variability_admin_page() {
                             name="shortcode_name"
                             value=""
                             class="regular-text"
-                            placeholder="<?php esc_attr_e( 'e.g. precio_producto', 'variability' ); ?>"
+                            placeholder="<?php esc_attr_e( 'e.g. sitewide_discount', 'variability' ); ?>"
                             required
                         >
                         <p class="description">
@@ -184,7 +184,7 @@ function variability_admin_page() {
                             name="shortcode_value"
                             value=""
                             class="regular-text"
-                            placeholder="<?php esc_attr_e( 'e.g. 999.99', 'variability' ); ?>"
+                            placeholder="<?php esc_attr_e( 'e.g. 30%', 'variability' ); ?>"
                         >
                     </td>
                 </tr>
@@ -233,10 +233,10 @@ function variability_admin_page() {
             printf(
                 /* translators: 1: shortcode name, 2: shortcode value, 3: shortcode tag, 4: shortcode value repeated */
                 esc_html__( 'Add a variable with name %1$s and value %2$s, then write %3$s in your content — it will display %4$s wherever placed.', 'variability' ),
-                '<code>precio_producto</code>',
-                '<code>999.99</code>',
-                '<code>[precio_producto]</code>',
-                '<em>999.99</em>'
+                '<code>' . esc_html__( 'sitewide_discount', 'variability' ) . '</code>',
+                '<code>30%</code>',
+                '<code>[' . esc_html__( 'sitewide_discount', 'variability' ) . ']</code>',
+                '<em>30%</em>'
             );
             ?>
         </div>

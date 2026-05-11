@@ -43,8 +43,11 @@ msgstr "Agregar nueva variable"
 msgid "Shortcode name"
 msgstr "Nombre del shortcode"
 
-msgid "e.g. precio_producto"
-msgstr "ej. precio_producto"
+msgid "sitewide_discount"
+msgstr "descuento_general"
+
+msgid "e.g. sitewide_discount"
+msgstr "ej. descuento_general"
 
 msgid "Use only lowercase letters, numbers, and underscores. Used as %s."
 msgstr "Usa solo letras minúsculas, números y guiones bajos. Se usa como %s."
@@ -52,8 +55,8 @@ msgstr "Usa solo letras minúsculas, números y guiones bajos. Se usa como %s."
 msgid "Value"
 msgstr "Valor"
 
-msgid "e.g. 999.99"
-msgstr "ej. 999.99"
+msgid "e.g. 30%"
+msgstr "ej. 30%"
 
 msgid "Add Variable"
 msgstr "Agregar variable"
