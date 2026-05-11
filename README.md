@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/prykon/variability/refs/heads/main/icon.png" alt="Variability" width="60" align="right">
+
 # Variability
 
 A lightweight WordPress plugin that lets admins create shortcodes for custom variables and reuse them anywhere in content.
